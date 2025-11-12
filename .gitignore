@@ -1,0 +1,93 @@
+# =============== #
+# Unity generated #
+# =============== #
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+Obj/
+
+# ============ #
+# User-specific #
+# ============ #
+UserSettings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+
+# ============ #
+# OS generated #
+# ============ #
+.DS_Store
+.DS_Store.meta
+Thumbs.db
+
+# ============= #
+# IDE-specific  #
+# ============= #
+.vscode/
+.idea/
+*.code-workspace
+.vs/
+
+# ============ #
+# Unity Cache  #
+# ============ #
+sysinfo.txt
+*.stackdump
+*.diff
+*.orig
+*.patch
+CrashReports/
+
+# ================= #
+# Build Artifacts   #
+# ================= #
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ============== #
+# Other Tools    #
+# ============== #
+# Rider
+.idea/
+*.sln.iml
+
+# JetBrains Rider plugin cache
+.gradle/
+.cache/
+.cvs/
+*.iml
+
+# ================= #
+# Addressables, etc #
+# ================= #
+[Aa]sset[Bb]undles/
+[Aa]ssetBundles/
+[Aa]ssets/StreamingAssets/
+
+# =============== #
+# Collaborate     #
+# =============== #
+.collabignore
+.collab/
